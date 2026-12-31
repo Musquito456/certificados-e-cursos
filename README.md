@@ -1,34 +1,65 @@
+
 # 🎓 Certificados e Cursos
 
-Repositória destinado ao registro dos meus cursos,
-certificações e qualificações na área de Tecnologia
-da Informação.
+Repositório destinado ao registro dos meus cursos,
+certificados, certificações e qualificações na área
+de Tecnologia da Informação.
 
-## 📚 Certificados
+Este espaço reúne minha trajetória de aprendizado,
+os conhecimentos adquiridos e as qualificações
+desenvolvidas ao longo da minha formação.
 
-### Cisco Networking Academy
+---
 
-| Curso | Status | Emissão |
-|---|---|---
-| Computer Hardware Basics | Concluído | 31/12/2026 |
+## 📚 Certificados e Cursos Concluídos
 
-**Conteúdos estudados**
-- Componentes de computadores.
-- Montagem e manutenção de computadores.
+### 🖥️ Cisco Networking Academy
+
+| Curso | Status | Data de emissão |
+|:---|:---:|:---:|
+| Computer Hardware Basics | ✅ Concluído | 31/12/2026 |
+
+**Principais conteúdos estudados:**
+
+- Componentes e arquitetura de computadores.
+- Montagem, manutenção e atualização de computadores.
 - Hardware de notebooks.
-- Dispositivos móveis.
+- Características de dispositivos móveis.
 - Segurança e manutenção preventiva.
 
-## 🎯 Objetivos e aprendizados
+---
 
-- Redes de computadores.
+## 🎯 Áreas de Interesse e Aprendizado
+
+- Redes de computadores e protocolos.
 - Sistemas operacionais.
-- Linux.
+- Linux e linha de comando.
 - Cibersegurança.
 - Pentest e SOC.
-- Programção e automação.
+- Programação e automação.
+- Banco de dados e SQL.
 
-## 📌 Observação
+---
 
-Este repositório será atualizado conforme
-novos cursos e certificações forem concluídos.
+## 📈 Objetivos
+
+Continuar desenvolvendo conhecimentos técnicos
+por meio de cursos, estudos independentes,
+laboratórios práticos e projetos pessoais.
+
+Meu objetivo é construir uma base sólida em
+Tecnologia da Informação, com foco especial
+em Redes de Computadores e Cibersegurança.
+
+---
+
+## 📌 Sobre este repositório
+
+Este repositório será atualizado continuamente
+conforme novos cursos, certificados e qualificações
+forem concluídos.
+
+Cada conquista representa mais uma etapa
+da minha evolução profissional e acadêmica.
+
+**Sempre aprendendo, praticando e evoluindo!** 🚀
