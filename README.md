@@ -32,4 +32,3 @@ da Informação.
 
 Este repositório será atualizado conforme
 novos cursos e certificações forem concluídos.
-
